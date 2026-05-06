@@ -5,27 +5,27 @@ const services = [
   {
     name: 'Network Security Check',
     description: 'Review routers, firewalls, Wi-Fi settings, and basic network risks.',
-    image: 'https://raw.githubusercontent.com/PSIMS226/CIS340/main/PP04/images/network-security.jpg',
+    image: 'https://raw.githubusercontent.com/PSIMS226/PP04/main/images/network-security.jpg',
   },
   {
     name: 'Device Setup',
     description: 'Set up laptops, software, accounts, and security settings.',
-    image: 'https://raw.githubusercontent.com/PSIMS226/CIS340/main/PP04/images/device-setup.jpg',
+    image: 'https://raw.githubusercontent.com/PSIMS226/PP04/main/images/device-setup.jpg',
   },
   {
     name: 'Data Backup Plan',
     description: 'Create a backup process to protect important business files.',
-    image: 'https://raw.githubusercontent.com/PSIMS226/CIS340/main/PP04/images/data-backup.jpg',
+    image: 'https://raw.githubusercontent.com/PSIMS226/PP04/main/images/data-backup.jpg',
   },
   {
     name: 'Cybersecurity Training',
     description: 'Teach employees how to avoid phishing, scams, and weak passwords.',
-    image: 'https://raw.githubusercontent.com/PSIMS226/CIS340/main/PP04/images/cyber-training.jpg',
+    image: 'https://raw.githubusercontent.com/PSIMS226/PP04/main/images/cyber-training.jpg',
   },
   {
     name: 'System Monitoring',
     description: 'Monitor devices and systems for downtime or unusual activity.',
-    image: 'https://raw.githubusercontent.com/PSIMS226/CIS340/main/PP04/images/system-monitoring.jpg',
+    image: 'https://raw.githubusercontent.com/PSIMS226/PP04/main/images/system-monitoring.jpg',
   },
 ];
 

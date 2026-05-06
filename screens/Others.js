@@ -23,7 +23,7 @@ export default function Others() {
 
       <Image
         source={{
-          uri: 'https://raw.githubusercontent.com/PSIMS226/CIS340/main/PP04/images/cyber-tip.jpg',
+          uri: 'https://raw.githubusercontent.com/PSIMS226/PP04/main/images/cyber-tip.jpg',
         }}
         style={styles.image}
       />

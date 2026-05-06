@@ -5,17 +5,17 @@ const offers = [
   {
     title: 'Free Security Scan',
     description: 'Get a free basic security scan with any service request.',
-    image: 'https://raw.githubusercontent.com/PSIMS226/CIS340/main/PP04/images/network-security.jpg',
+    image: 'https://raw.githubusercontent.com/PSIMS226/PP04/main/images/network-security.jpg',
   },
   {
     title: 'Password Safety Week',
     description: '20% off cybersecurity training for small businesses.',
-    image: 'https://raw.githubusercontent.com/PSIMS226/CIS340/main/PP04/images/password-offer.jpg',
+    image: 'https://raw.githubusercontent.com/PSIMS226/PP04/main/images/password-offer.jpg',
   },
   {
     title: 'Backup Bundle',
     description: 'Request backup planning and get a free recovery checklist.',
-    image: 'https://raw.githubusercontent.com/PSIMS226/CIS340/main/PP04/images/backup-offer.jpg',
+    image: 'https://raw.githubusercontent.com/PSIMS226/PP04/main/images/backup-offer.jpg',
   },
 ];
 

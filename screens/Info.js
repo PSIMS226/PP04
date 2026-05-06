@@ -6,7 +6,7 @@ export default function Info() {
     <ScrollView style={styles.container}>
       <Image
         source={{
-          uri: 'https://raw.githubusercontent.com/PSIMS226/CIS340/main/PP04/images/cyber-banner.jpg',
+          uri: 'https://raw.githubusercontent.com/PSIMS226/PP04/main/images/cyber-banner.jpg',
         }}
         style={styles.image}
       />
